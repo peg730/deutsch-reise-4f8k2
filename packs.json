@@ -1,0 +1,140 @@
+{
+  "version": "2026.12.11-eb70cf88",
+  "generatedAt": "2026-12-11T05:44:26+00:00",
+  "packs": [
+    {
+      "id": "core",
+      "title": "核心介面＋發音＋單字",
+      "de": "Der Zug und die Stimme",
+      "description": "介面、首頁、發音八單元、文法速查表、全部 1,271 個單字、生活用語、插圖與圖示。其他包都靠它開車，不能移除。",
+      "files": [
+        "index.html",
+        "manifest.webmanifest",
+        "icon.svg",
+        "icon-maskable.svg",
+        "assets/app-1eee8908fe.js",
+        "assets/app-43b4f168fd.css",
+        "data/core-d8f2b304bf.json",
+        "packs.json",
+        "art/l1.svg",
+        "art/l2.svg",
+        "art/l3.svg",
+        "art/l4.svg",
+        "art/l5.svg",
+        "art/l6.svg",
+        "art/l7.svg",
+        "art/l8.svg",
+        "art/l9.svg",
+        "art/l10.svg",
+        "art/l11.svg",
+        "art/l12.svg",
+        "art/l13.svg",
+        "art/l14.svg",
+        "art/l15.svg",
+        "art/l16.svg",
+        "art/l17.svg",
+        "art/l18.svg",
+        "art/l19.svg",
+        "art/l20.svg",
+        "art/a1exam.svg",
+        "art/a2concert.svg",
+        "art/a2dogs.svg",
+        "art/a2fest.svg",
+        "art/a2fussball.svg",
+        "art/a2invent.svg",
+        "art/a2mail.svg",
+        "art/a2move.svg",
+        "art/a2park.svg",
+        "art/a2yoga.svg",
+        "art/finish.svg",
+        "art/libdog.svg",
+        "art/libxmas.svg",
+        "art/liborch.svg",
+        "art/libdiary.svg",
+        "art/libduden.svg",
+        "art/libgym.svg",
+        "art/libtravel.svg",
+        "art/libdino.svg",
+        "art/wave.svg",
+        "art/coffee.svg",
+        "art/read.svg",
+        "art/sleep.svg",
+        "art/think.svg",
+        "art/thumbs.svg",
+        "art/celebrate.svg",
+        "art/listen.svg",
+        "art/passport.svg"
+      ],
+      "dataFile": "data/core-d8f2b304bf.json",
+      "required": true,
+      "counts": {
+        "words": 1271,
+        "pronunciationUnits": 8
+      },
+      "bytes": 1505595
+    },
+    {
+      "id": "a1",
+      "title": "A1・柏林到帕紹",
+      "de": "Berlin → Passau",
+      "description": "L1–L20 加里程碑：認識新朋友、發音、數字、市場、餐廳、交通、日期、完成式、看醫生……小口卡講解、測驗和城市章全在裡面。",
+      "files": [
+        "data/a1-b4287beb63.json"
+      ],
+      "dataFile": "data/a1-b4287beb63.json",
+      "counts": {
+        "units": 21,
+        "lessons": 67,
+        "sections": 129
+      },
+      "bytes": 218554
+    },
+    {
+      "id": "a2",
+      "title": "A2・薩爾茨堡到維也納",
+      "de": "Salzburg → Wien",
+      "description": "A2 二十章加結業站：weil、dass、關係子句、過去式、被動式、Konjunktiv II、屬格……一路開到維也納。",
+      "files": [
+        "data/a2-a36e58bd22.json"
+      ],
+      "dataFile": "data/a2-a36e58bd22.json",
+      "counts": {
+        "units": 21,
+        "lessons": 41,
+        "sections": 68
+      },
+      "bytes": 112839
+    },
+    {
+      "id": "library",
+      "title": "圖書館＋旅行實戰",
+      "de": "Die Bibliothek",
+      "description": "圖解字典、六本 Waldo、三本短繪本、Greg 日記十個月、Duden 字母書、前 200 字、文法小旅行、十一個旅行情境和小字典補充字。",
+      "files": [
+        "data/library-d2b5cd6c35.json"
+      ],
+      "dataFile": "data/library-d2b5cd6c35.json",
+      "counts": {
+        "themes": 18,
+        "books": 39,
+        "travel": 11
+      },
+      "bytes": 144754
+    },
+    {
+      "id": "grammar",
+      "title": "文法健身房",
+      "de": "Grammatik-Studio",
+      "description": "A1／A2 完整 19 個專題加 B1 先睹為快 6 個，共 176 題原創練習，跟主線課程雙向連結。",
+      "files": [
+        "data/grammar-3548173845.json"
+      ],
+      "dataFile": "data/grammar-3548173845.json",
+      "counts": {
+        "topics": 25,
+        "questions": 176
+      },
+      "bytes": 38685
+    }
+  ]
+}

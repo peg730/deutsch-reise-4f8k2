@@ -1,0 +1,30 @@
+{
+  "name": "德文四十站・Berlin → Wien",
+  "short_name": "德文四十站",
+  "description": "從零到 A2 的德文旅行手帳：四十站課程、發音、單字卡、文法健身房與圖書館，下載後可完全離線使用。",
+  "lang": "zh-Hant",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f9",
+  "theme_color": "#163a73",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
